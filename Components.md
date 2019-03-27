@@ -5,10 +5,10 @@
 <tr>
 <th>Name</th>
 <th>Diam.</th>
-<th>P</th>
-<th>U</th>
-<th>n</th>
-<th>M</th>
+<th>P(w)</th>
+<th>U(v)</th>
+<th>n(rpm)</th>
+<th>M(mNm)</th>
 <th>Weight (g)</th>
 <th>Price</th>
 <th>Notes</th>
