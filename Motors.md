@@ -3,11 +3,11 @@ The spreadsheet can be downloaded from [here](https://github.com/griffith-innova
 <table>
     <tr>
         <th rowspan="2">Item</th>
-        <th rowspan="2">Diameter</th>
-        <th rowspan="2">Watts</th>
-        <th rowspan="2">Volts</th>
+        <th rowspan="2">D</th>
+        <th rowspan="2">P(w)</th>
+        <th rowspan="2">U(v)</th>
         <th rowspan="2">RPM</th>
-        <th rowspan="2">Torque (mNm)</th>
+        <th rowspan="2">M(mNm)</th>
         <th rowspan="2">Price (&euro;)</th>
         <th colspan="3">Geared Outputs</th>
     </tr>
