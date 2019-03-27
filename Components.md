@@ -9,6 +9,7 @@
 <th>U</th>
 <th>n</th>
 <th>M</th>
+<th>Weight (g)</th>
 <th>Price</th>
 <th>Notes</th>
 </tr>
@@ -20,13 +21,14 @@
 <td>24v</td>
 <td>7580rpm</td>
 <td>177 mNm</td>
+<td>480 ea</td>
 <td>&euro; 343.73</td>
 <td>At 7:1 gear ratios, it will be <br><strong>1,203 mNm</strong> at <strong>1,115 rpm</strong></td>
 </tr>
 
 <tr>
 <td><a href="https://www.maxonmotor.com/maxon/view/product/motor/ecmotor/ecflat/ecflat60/625858">EC60 flat</a></td>
-<td>60mm</td><td>150w</td><td>24v</td><td>4300rpm</td><td>401mNm</td><td>&euro; 118.00</td>
+<td>60mm</td><td>150w</td><td>24v</td><td>4300rpm</td><td>401mNm</td><td>350 ea</td><td>&euro; 118.00</td>
 <td>At 3.7:1 gear ratios, it will be <br><strong>1,983 mNm</strong> at <strong>1,162 rpm</strong></td>
 </tr>
 
