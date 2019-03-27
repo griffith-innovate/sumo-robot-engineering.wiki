@@ -1,17 +1,19 @@
 # Maxon Motors
 <table>
     <tr>
-        <th>Item</th>
-        <th>Diameter</th>
-        <th>Watts</th>
-        <th>Volts</th>
-        <th>RPM</th>
-        <th>Torque (mNm)</th>
-        <th> Price (Euro) </th>
-        <th> Ratio </th>
-        <th>RPM</th>
-        <th>Torque</th>
+        <th rowspan="2">Item</th>
+        <th rowspan="2">Diameter</th>
+        <th rowspan="2">Watts</th>
+        <th rowspan="2">Volts</th>
+        <th rowspan="2">RPM</th>
+        <th rowspan="2">Torque (mNm)</th>
+        <th rowspan="2">Price (&euro;)</th>
+        <th colspan="3">Geared Outputs</th>
     </tr>
+    <tr>
+        <th>Ratio</th>
+        <th>RPM</th>
+        <th>Torque</th></tr>
     <tr>
         <td>EC 90 flat </td>
         <td>90</td>
