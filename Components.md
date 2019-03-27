@@ -1,6 +1,7 @@
 # List of Components
 
 ## Motor Options
+A more complete list of Maxon motors are available [here](https://github.com/griffith-innovate/sumo-robot-engineering/wiki/Motors)
 <table>
 <tr>
 <th>Name</th>
