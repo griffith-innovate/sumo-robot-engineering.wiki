@@ -21,7 +21,7 @@
 <td>7580rpm</td>
 <td>177 mNm</td>
 <td>&euro; 343.73</td>
-<td>At 7:1 gear ratios, it will be **1,203 mNm** at **1,115 rpm**</td>
+<td>At 7:1 gear ratios, it will be <strong>1,203 mNm</strong> at <strong>1,115 rpm</strong></td>
 </tr>
 
 <tr>
