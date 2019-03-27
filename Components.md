@@ -1,8 +1,6 @@
 # List of Components
 
 ## Motor Options
-* [Maxon EC60 flat 24v 150w](https://www.maxonmotor.com/maxon/view/product/motor/ecmotor/ecflat/ecflat60/625858)
-* [Maxon RE40 24v 150w](https://www.maxonmotor.com.au/maxon/view/product/motor/dcmotor/re/re40/148867) 480g ea<br>
 <table>
 <tr>
 <th>Name</th>
@@ -12,6 +10,7 @@
 <th>n</th>
 <th>M</th>
 <th>Price</th>
+<th>Notes</th>
 </tr>
 
 <tr>
@@ -22,6 +21,7 @@
 <td>7580rpm</td>
 <td>177 mNm</td>
 <td>&euro; 343.73</td>
+<td>At 7:1 gear ratios, it will be **1,203 mNm** at **1,115 rpm**</td>
 </tr>
 
 <tr>
