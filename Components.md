@@ -32,6 +32,12 @@
 <td>At 3.7:1 gear ratios, it will be <br><strong>1,983 mNm</strong> at <strong>1,162 rpm</strong></td>
 </tr>
 
+
+<tr>
+<td><a href="https://www.maxonmotor.com.au/maxon/view/product/motor/ecmotor/ecflat/ecflat60/625858">EC-Max 40</a></td>
+<td>40</td><td>150</td><td>24</td><td>4300</td><td>401</td><td>350 ea</td><td>&euro; 118.00</td>
+<td>At 3.7:1 gear ratios, it will be <br><strong>1,983 mNm</strong> at <strong>1,162 rpm</strong></td>
+</tr>
 </table>
 
 
