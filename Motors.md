@@ -1,4 +1,5 @@
 # Maxon Motors
+The spreadsheet can be downloaded from [here](https://github.com/griffith-innovate/sumo-robot-engineering/raw/master/motors.xlsx) and is available on the repo. 
 <table>
     <tr>
         <th rowspan="2">Item</th>
