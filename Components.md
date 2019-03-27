@@ -36,7 +36,22 @@
 
 
 ## Motor Drivers
-* Maxon Motor Controller<br>
+<table>
+<tr>
+<th>Name</th>
+<th>D (mm)</th>
+<th>W (mm)</th>
+<th>H (mm)</th>
+<th>W (g)</th>
+<th>Price</th>
+<th>Notes</th>
+</tr>
+
+<tr>
+<td><ahref="https://www.maxonmotor.com.au/maxon/view/product/control/380200">Maxon Motor Controller</a></td>
+<td>43.18</td><td>27.94</td><td>12.7</td><td>9</td><td>CHF 74.20</td><td>1 required per motor</td>
+</tr>
+</table>
 
 ## Gears
 * 2x Maxon Planetary Gears<br>
